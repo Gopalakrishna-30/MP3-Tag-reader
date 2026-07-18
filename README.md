@@ -24,6 +24,8 @@ Binary File Handling
 File Pointer Manipulation
 Command-Line Arguments
 ID3v2 Metadata Parsing
+
+
 📂 Project Structure
 MP3_Tag_Reader_Editor/
 │── main.c
@@ -35,7 +37,6 @@ MP3_Tag_Reader_Editor/
 │── sample.mp3
 └── README.md
 
-The file names may vary depending on your implementation.
 How It Works :
 Read Operation
 Opens the MP3 file in binary mode.
